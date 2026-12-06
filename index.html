@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Avanza — Marketinška strast za rast</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 5% 80px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(230,48,18,0.12) 0%, transparent 70%),
+              radial-gradient(ellipse 60% 40% at 80% 80%, rgba(240,165,0,0.07) 0%, transparent 60%);
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
+}
+.hero-content { position: relative; z-index: 1; max-width: 880px; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--grey);
+  margin-bottom: 32px; padding: 8px 20px;
+  border: 1px solid var(--border); border-radius: 100px;
+  background: rgba(255,255,255,0.03);
+}
+.hero-badge::before {
+  content: ''; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--grad);
+}
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 1.0;
+  letter-spacing: -3px;
+  margin-bottom: 28px;
+}
+.hero h1 .grad {
+  background: var(--grad-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  color: var(--grey); font-size: 1.1rem; line-height: 1.75;
+  max-width: 540px; margin: 0 auto 48px;
+}
+.hero-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.hero-stats {
+  display: flex; gap: 56px; justify-content: center;
+  margin-top: 72px; padding-top: 48px;
+  border-top: 1px solid var(--border); flex-wrap: wrap;
+}
+.stat-num {
+  font-family: 'Syne', sans-serif; font-size: 2.6rem; font-weight: 800;
+  background: var(--grad-text);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; line-height: 1; margin-bottom: 6px;
+}
+.stat-label { font-size: 0.8rem; color: var(--grey); font-weight: 500; }
+
+/* About preview */
+.about-preview { background: var(--dark); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.about-text .section-title { margin-bottom: 20px; }
+.about-text p { color: var(--grey); font-size: 1rem; line-height: 1.8; margin-bottom: 14px; }
+.about-text .link-arrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: white; font-weight: 600; text-decoration: none;
+  font-size: 0.9rem; margin-top: 8px; transition: gap 0.2s;
+}
+.about-text .link-arrow:hover { gap: 14px; }
+.about-visual {
+  border-radius: 20px; overflow: hidden; aspect-ratio: 4/3;
+  background: var(--card-bg); border: 1px solid var(--border);
+  position: relative;
+}
+.about-visual-bg { position: absolute; inset: 0; background: var(--grad); opacity: 0.1; }
+.about-visual-content {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center; padding: 40px;
+}
+.about-big {
+  font-family: 'Syne', sans-serif; font-size: 6rem; font-weight: 800;
+  background: var(--grad-text);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; line-height: 1; margin-bottom: 8px;
+}
+.about-small { color: var(--grey); font-size: 0.9rem; }
+
+/* Services preview */
+.services-preview-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.service-mini {
+  background: var(--card-bg); border: 1px solid var(--border);
+  border-radius: 14px; padding: 28px 24px; transition: all 0.3s;
+  text-decoration: none; color: var(--white); display: block;
+}
+.service-mini:hover { border-color: rgba(230,48,18,0.3); transform: translateY(-4px); }
+.service-mini .num { font-size: 0.7rem; font-weight: 700; letter-spacing: 2px; color: var(--orange); margin-bottom: 12px; }
+.service-mini .name { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+.service-mini .desc { color: var(--grey); font-size: 0.82rem; line-height: 1.6; }
+
+/* CTA */
+.cta { text-align: center; }
+.cta .section-title { margin: 0 auto 20px; }
+.cta p { color: var(--grey); font-size: 1.05rem; margin-bottom: 36px; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+@media (max-width: 900px) {
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .services-preview-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .services-preview-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Digitalna marketinška agencija · Zagreb</div>
+    <h1>Marketinška<br><span class="grad">strast za rast</span></h1>
+    <p class="hero-sub">Avanza je više način razmišljanja nego agencija. Avanza je rast — temeljen na razumijevanju, posvećenosti, strategiji i kreativnosti.</p>
+    <div class="hero-actions">
+      <a href="kontakt.html" class="btn-primary">Besplatne konzultacije &rarr;</a>
+      <a href="usluge.html" class="btn-secondary">Naše usluge</a>
+    </div>
+    <div class="hero-stats">
+      <div><div class="stat-num">50+</div><div class="stat-label">Zadovoljnih klijenata</div></div>
+      <div><div class="stat-num">3×</div><div class="stat-label">Prosječni rast dosega</div></div>
+      <div><div class="stat-num">100%</div><div class="stat-label">Predanost rezultatima</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div id="marquee-home"></div>
+
+<!-- O NAMA PREVIEW -->
+<section class="section about-preview">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-text fade-up">
+        <span class="eyebrow">Avanzin mindset</span>
+        <h2 class="section-title">Dobrodošli u svijet <span class="accent">Avanze</span></h2>
+        <p>Moderna i dinamična agencija koja razumije dinamiku digitalnog svijeta. Kroz promišljene strategije i personalizirane kampanje pomažemo Vam da se istaknete i povežete s pravom publikom.</p>
+        <p>Rast počinje razumijevanjem. Svaki brend ima ritam, energiju i cilj — a mi ih spajamo kroz strategiju, sadržaj i analitiku.</p>
+        <a href="o-nama.html" class="link-arrow">Više o nama &rarr;</a>
+      </div>
+      <div class="about-visual fade-up">
+        <div class="about-visual-bg"></div>
+        <div class="about-visual-content">
+          <div class="about-big">↑</div>
+          <div class="about-small">Vaš rast,<br>naša misija</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USLUGE PREVIEW -->
+<section class="section section-dark">
+  <div class="section-inner">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;flex-wrap:wrap;gap:20px;" class="fade-up">
+      <div>
+        <span class="eyebrow">Avanzin stil</span>
+        <h2 class="section-title">Personalizirana marketinška <span class="accent">rješenja</span></h2>
+      </div>
+      <a href="usluge.html" class="btn-secondary">Sve usluge</a>
+    </div>
+    <div class="services-preview-grid">
+      <a href="usluge.html" class="service-mini fade-up">
+        <div class="num">01</div>
+        <div class="name">Marketing</div>
+        <div class="desc">Podatke, strategiju i emociju u službi Vašeg brenda.</div>
+      </a>
+      <a href="usluge.html" class="service-mini fade-up">
+        <div class="num">02</div>
+        <div class="name">Kreativa</div>
+        <div class="desc">Vizuali koji grade kredibilitet i povezanost s publikom.</div>
+      </a>
+      <a href="usluge.html" class="service-mini fade-up">
+        <div class="num">03</div>
+        <div class="name">Strategija</div>
+        <div class="desc">Razumijemo ciljeve, publiku i tržište. Gradimo plan.</div>
+      </a>
+      <a href="usluge.html" class="service-mini fade-up">
+        <div class="num">04</div>
+        <div class="name">Growth</div>
+        <div class="desc">Rast kroz analizu, optimizaciju i posvećenost.</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta">
+  <div class="section-inner">
+    <span class="eyebrow">Razgovarajmo</span>
+    <h2 class="section-title fade-up">Rast počinje <span class="accent">razgovorom</span></h2>
+    <p class="fade-up">Zakažite besplatne konzultacije s našim timom i napravimo prve pametne poteze, zajedno.</p>
+    <div class="fade-up">
+      <a href="kontakt.html" class="btn-primary">Kontaktirajte nas &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="shared.js"></script>
+<script>
+  renderNav('index.html');
+  renderFooter();
+  document.getElementById('marquee-home').innerHTML = renderMarquee();
+  initAnimations();
+</script>
+</body>
+</html>
