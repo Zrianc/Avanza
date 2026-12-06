@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eventi — Avanza</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <span class="eyebrow" data-c="hero_oznaka"></span>
+    <h1><span data-c="hero_naslov"></span> <span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" data-c="hero_istaknuto"></span></h1>
+    <p data-c="hero_tekst"></p>
+  </div>
+</div>
+
+<div class="marquee-slot"></div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="events-grid" data-list="eventi"></div>
+  </div>
+</section>
+
+<section class="section section-dark" style="text-align:center;">
+  <div class="section-inner">
+    <span class="eyebrow" data-c="cta_oznaka"></span>
+    <h2 class="section-title fade-up" style="margin:0 auto 20px;"><span data-c="cta_naslov"></span> <span class="accent" data-c="cta_istaknuto"></span></h2>
+    <p class="fade-up" style="color:var(--grey);font-size:1.05rem;max-width:480px;margin:0 auto 36px;" data-c="cta_tekst"></p>
+    <div class="fade-up"><a href="kontakt.html" class="btn-primary"><span data-c="cta_gumb"></span> &rarr;</a></div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+<script src="shared.js"></script>
+<script>initPage('eventi.html', 'eventi');</script>
+</body>
+</html>

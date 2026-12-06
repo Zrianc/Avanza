@@ -8,6 +8,7 @@ Stranica: https://zrianc.github.io/avanza/
 2. Odaberi repozitorij **avanza**.
 3. Lijevo u izborniku odaberi što želiš urediti:
    - **⭐ Klijenti i recenzije**: novi klijent s logom, nova recenzija
+   - **📸 Eventi (članci)**: novi članak o eventu sa slikama i videom
    - **🧩 Usluge**: dodavanje, brisanje i preimenovanje usluga
    - **🏠 Početna**, **👋 O nama**, **✉️ Kontakt**: tekstovi na stranicama
    - **⚙️ Kontakt podaci, mreže i statistike**: email, telefon, linkovi, brojke
@@ -21,6 +22,13 @@ U **⭐ Klijenti i recenzije** u dijelu *Klijenti (logotipovi)* klikni **Add**, 
 ### Nova usluga
 U **🧩 Usluge** klikni **Add** i ispuni naziv, kratki opis, duži opis i stavke.
 Za brisanje usluge koristi ikonu kante. Nova usluga se sama pojavi na početnoj, u footeru i u kontakt formi.
+
+### Novi članak o eventu
+U **📸 Eventi (članci)** u dijelu *Članci o eventima* klikni **Add** i ispuni:
+naslov, datum, kratki opis, naslovnu sliku i tekst. Po želji dodaj i galeriju slika i video.
+Za video zalijepi YouTube ili Vimeo link, ili uploadaj kratki MP4 (do ~20 MB).
+Ako članak još nije spreman, uključi **Sakrij članak**.
+Najnoviji članci se sami pojavljuju na stranici Eventi i na početnoj.
 
 ---
 

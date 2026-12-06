@@ -51,6 +51,46 @@ content:
       - { name: cta_tekst, label: "Dno stranice – tekst", type: text }
       - { name: cta_gumb, label: "Dno stranice – tekst na gumbu", type: string }
 
+  # ---------- EVENTI / ČLANCI ----------
+  - name: eventi
+    label: "📸 Eventi (članci)"
+    type: file
+    path: content/eventi.json
+    fields:
+      - name: clanci
+        label: "Članci o eventima"
+        description: "Klikni 'Add' za novi članak. Najnoviji (po datumu) se prikazuju prvi."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{datum} – {naslov}"
+        fields:
+          - { name: naslov, label: "Naslov", type: string, required: true }
+          - { name: datum, label: "Datum eventa", type: date }
+          - { name: lokacija, label: "Lokacija (nije obavezno)", type: string }
+          - { name: kratki_opis, label: "Kratki opis (prikazuje se na kartici)", type: text }
+          - { name: naslovna_slika, label: "Naslovna slika", type: image }
+          - { name: tekst, label: "Tekst članka", type: rich-text }
+          - { name: galerija, label: "Galerija slika", type: image, list: true }
+          - { name: video_link, label: "Video – YouTube ili Vimeo link (nije obavezno)", type: string, description: "Zalijepi link na video, npr. https://www.youtube.com/watch?v=..." }
+          - { name: video_datoteka, label: "Video – upload datoteke (nije obavezno)", type: file, description: "Kratki MP4 video (do ~20 MB). Za dulje videe bolje je staviti na YouTube i zalijepiti link." }
+          - { name: skriveno, label: "Sakrij članak (skica, još nije spreman)", type: boolean }
+      - { name: hero_oznaka, label: "Stranica Eventi – mala oznaka", type: string }
+      - { name: hero_naslov, label: "Stranica Eventi – naslov", type: string }
+      - { name: hero_istaknuto, label: "Stranica Eventi – istaknuti dio naslova", type: string }
+      - { name: hero_tekst, label: "Stranica Eventi – tekst", type: text }
+      - { name: prazno_tekst, label: "Tekst kad još nema članaka", type: string }
+      - { name: pocetna_prikazi, label: "Prikaži najnovije evente na početnoj", type: boolean }
+      - { name: pocetna_oznaka, label: "Početna – mala oznaka", type: string }
+      - { name: pocetna_naslov, label: "Početna – naslov", type: string }
+      - { name: pocetna_istaknuto, label: "Početna – istaknuti dio naslova", type: string }
+      - { name: cta_oznaka, label: "Dno stranice – mala oznaka", type: string }
+      - { name: cta_naslov, label: "Dno stranice – naslov", type: string }
+      - { name: cta_istaknuto, label: "Dno stranice – istaknuti dio", type: string }
+      - { name: cta_tekst, label: "Dno stranice – tekst", type: text }
+      - { name: cta_gumb, label: "Dno stranice – tekst na gumbu", type: string }
+
   # ---------- USLUGE ----------
   - name: usluge
     label: "🧩 Usluge"

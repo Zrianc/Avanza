@@ -199,7 +199,21 @@
   </div>
 </section>
 
-<section class="section section-dark" style="text-align:center;">
+<!-- NAJNOVIJI EVENTI (prikazuje se samo ako postoje članci) -->
+<section class="section section-dark" data-section="eventi-pocetna" hidden>
+  <div class="section-inner">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;flex-wrap:wrap;gap:20px;" class="fade-up">
+      <div>
+        <span class="eyebrow" data-e="pocetna_oznaka"></span>
+        <h2 class="section-title"><span data-e="pocetna_naslov"></span> <span class="accent" data-e="pocetna_istaknuto"></span></h2>
+      </div>
+      <a href="eventi.html" class="btn-secondary">Svi eventi</a>
+    </div>
+    <div class="events-grid" data-list="eventi-pocetna"></div>
+  </div>
+</section>
+
+<section class="section" style="text-align:center;">
   <div class="section-inner">
     <span class="eyebrow" data-c="cta_oznaka"></span>
     <h2 class="section-title fade-up" style="margin:0 auto 20px;"><span data-c="cta_naslov"></span> <span class="accent" data-c="cta_istaknuto"></span></h2>
