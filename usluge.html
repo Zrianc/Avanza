@@ -44,89 +44,31 @@
 
 <div class="page-hero">
   <div class="page-hero-inner">
-    <span class="eyebrow">Avanzin stil</span>
-    <h1>Personalizirana marketinška<br><span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">rješenja</span></h1>
-    <p>Rast počinje razumijevanjem. Svaki brend ima ritam, energiju i cilj, a mi ih spajamo kroz strategiju, sadržaj i analitiku.</p>
+    <span class="eyebrow" data-c="hero_oznaka"></span>
+    <h1><span data-c="hero_naslov"></span> <span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" data-c="hero_istaknuto"></span></h1>
+    <p data-c="hero_tekst"></p>
   </div>
 </div>
 
-<div id="marquee"></div>
+<div class="marquee-slot"></div>
 
 <section class="section">
   <div class="section-inner">
-    <div class="usluge-grid">
-      <div class="usluga-card fade-up">
-        <div class="usluga-num">01</div>
-        <div class="usluga-title">Marketing</div>
-        <p class="usluga-desc">Naš pristup kombinira podatke, strategiju i emociju kako bi Vaš brend postao nešto o čemu se priča, dijeli i pamti.</p>
-        <ul class="usluga-features">
-          <li>Upravljanje društvenim mrežama</li>
-          <li>Plaćene kampanje (Meta, Google)</li>
-          <li>Email marketing</li>
-          <li>Influencer marketing</li>
-          <li>Analitika i izvještavanje</li>
-        </ul>
-        <a href="kontakt.html" class="usluga-link">Zatraži ponudu &rarr;</a>
-      </div>
-      <div class="usluga-card fade-up">
-        <div class="usluga-num">02</div>
-        <div class="usluga-title">Kreativa</div>
-        <p class="usluga-desc">Naša kreativa je miks profesionalnog i prirodnog, kako bi se istovremeno gradili kredibilitet i povezanost publike s brendom.</p>
-        <ul class="usluga-features">
-          <li>Vizualni identitet i branding</li>
-          <li>Foto i video produkcija</li>
-          <li>Dizajn oglasa i materijala</li>
-          <li>Copywriting i storytelling</li>
-          <li>Grafički dizajn</li>
-        </ul>
-        <a href="kontakt.html" class="usluga-link">Zatraži ponudu &rarr;</a>
-      </div>
-      <div class="usluga-card fade-up">
-        <div class="usluga-num">03</div>
-        <div class="usluga-title">Strategija</div>
-        <p class="usluga-desc">Prije nego što krenemo stvarati, razumijemo — Vaše ciljeve, publiku i tržište. Na toj podlozi gradimo plan koji donosi rezultate.</p>
-        <ul class="usluga-features">
-          <li>Analiza tržišta i konkurencije</li>
-          <li>Definiranje ciljne publike</li>
-          <li>Strategija sadržaja</li>
-          <li>Pozicioniranje brenda</li>
-          <li>Dugoročni plan rasta</li>
-        </ul>
-        <a href="kontakt.html" class="usluga-link">Zatraži ponudu &rarr;</a>
-      </div>
-      <div class="usluga-card fade-up">
-        <div class="usluga-num">04</div>
-        <div class="usluga-title">Growth</div>
-        <p class="usluga-desc">Rast se ne događa slučajno. Mi ga gradimo analizom, optimizacijom, posvećenošću i sveobuhvatnošću.</p>
-        <ul class="usluga-features">
-          <li>Growth hacking strategije</li>
-          <li>Conversion rate optimizacija</li>
-          <li>A/B testiranje</li>
-          <li>SEO i organski rast</li>
-          <li>Retargeting kampanje</li>
-        </ul>
-        <a href="kontakt.html" class="usluga-link">Zatraži ponudu &rarr;</a>
-      </div>
-    </div>
+    <div class="usluge-grid" data-list="usluge"></div>
   </div>
 </section>
 
 <section class="section section-dark" style="text-align:center;">
   <div class="section-inner">
-    <span class="eyebrow">Idemo zajedno</span>
-    <h2 class="section-title fade-up" style="margin:0 auto 20px;">Nije li vrijeme da <span class="accent">počnete rasti</span>?</h2>
-    <p class="fade-up" style="color:var(--grey);font-size:1.05rem;max-width:480px;margin:0 auto 36px;">Zakažite besplatne konzultacije i zajedno odredimo koji je pravi korak za Vaš brend.</p>
-    <div class="fade-up"><a href="kontakt.html" class="btn-primary">Besplatne konzultacije &rarr;</a></div>
+    <span class="eyebrow" data-c="cta_oznaka"></span>
+    <h2 class="section-title fade-up" style="margin:0 auto 20px;"><span data-c="cta_naslov"></span> <span class="accent" data-c="cta_istaknuto"></span></h2>
+    <p class="fade-up" style="color:var(--grey);font-size:1.05rem;max-width:480px;margin:0 auto 36px;" data-c="cta_tekst"></p>
+    <div class="fade-up"><a href="kontakt.html" class="btn-primary"><span data-c="cta_gumb"></span> &rarr;</a></div>
   </div>
 </section>
 
 <div id="footer-placeholder"></div>
 <script src="shared.js"></script>
-<script>
-  renderNav('usluge.html');
-  renderFooter();
-  document.getElementById('marquee').innerHTML = renderMarquee();
-  initAnimations();
-</script>
+<script>initPage('usluge.html', 'usluge');</script>
 </body>
 </html>

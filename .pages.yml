@@ -1,0 +1,189 @@
+# Postavke za Pages CMS (https://app.pagescms.org)
+# Ovdje je definirano što se može uređivati na stranici.
+
+media:
+  input: images
+  output: images
+
+content:
+  # ---------- KLIJENTI I RECENZIJE ----------
+  - name: klijenti
+    label: "⭐ Klijenti i recenzije"
+    type: file
+    path: content/klijenti.json
+    fields:
+      - { name: hero_oznaka, label: "Vrh stranice – mala oznaka", type: string }
+      - { name: hero_naslov, label: "Vrh stranice – naslov", type: string }
+      - { name: hero_istaknuto, label: "Vrh stranice – istaknuti dio naslova (u boji)", type: string }
+      - { name: hero_tekst, label: "Vrh stranice – tekst", type: text }
+      - { name: klijenti_oznaka, label: "Klijenti – mala oznaka", type: string }
+      - { name: klijenti_naslov, label: "Klijenti – naslov", type: string }
+      - { name: klijenti_istaknuto, label: "Klijenti – istaknuti dio naslova", type: string }
+      - name: klijenti
+        label: "Klijenti (logotipovi)"
+        description: "Dodaj novog klijenta gumbom 'Add'. Logo najbolje kao PNG ili SVG s prozirnom pozadinom. Ako nema loga, prikazat će se ime."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{naziv}"
+        fields:
+          - { name: naziv, label: "Naziv klijenta", type: string, required: true }
+          - { name: logo, label: "Logo", type: image }
+          - { name: link, label: "Web stranica klijenta (nije obavezno)", type: string }
+      - { name: recenzije_oznaka, label: "Recenzije – mala oznaka", type: string }
+      - { name: recenzije_naslov, label: "Recenzije – naslov", type: string }
+      - { name: recenzije_istaknuto, label: "Recenzije – istaknuti dio naslova", type: string }
+      - name: recenzije
+        label: "Recenzije zadovoljnih klijenata"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{ime} – {firma}"
+        fields:
+          - { name: tekst, label: "Tekst recenzije", type: text, required: true }
+          - { name: ime, label: "Ime i prezime", type: string }
+          - { name: firma, label: "Firma / funkcija", type: string }
+      - { name: cta_oznaka, label: "Dno stranice – mala oznaka", type: string }
+      - { name: cta_naslov, label: "Dno stranice – naslov", type: string }
+      - { name: cta_istaknuto, label: "Dno stranice – istaknuti dio", type: string }
+      - { name: cta_tekst, label: "Dno stranice – tekst", type: text }
+      - { name: cta_gumb, label: "Dno stranice – tekst na gumbu", type: string }
+
+  # ---------- USLUGE ----------
+  - name: usluge
+    label: "🧩 Usluge"
+    type: file
+    path: content/usluge.json
+    fields:
+      - { name: hero_oznaka, label: "Vrh stranice – mala oznaka", type: string }
+      - { name: hero_naslov, label: "Vrh stranice – naslov", type: string }
+      - { name: hero_istaknuto, label: "Vrh stranice – istaknuti dio naslova", type: string }
+      - { name: hero_tekst, label: "Vrh stranice – tekst", type: text }
+      - name: usluge
+        label: "Usluge"
+        description: "Redoslijed se mijenja povlačenjem. Brojevi (01, 02…) se dodaju sami. Promjene se vide i na početnoj, u footeru i u kontakt formi."
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{naziv}"
+        fields:
+          - { name: naziv, label: "Naziv usluge", type: string, required: true }
+          - { name: kratki_opis, label: "Kratki opis (početna stranica)", type: string }
+          - { name: opis, label: "Duži opis (stranica Usluge)", type: text }
+          - { name: stavke, label: "Stavke (popis s kvačicama)", type: string, list: true }
+      - { name: cta_oznaka, label: "Dno stranice – mala oznaka", type: string }
+      - { name: cta_naslov, label: "Dno stranice – naslov", type: string }
+      - { name: cta_istaknuto, label: "Dno stranice – istaknuti dio", type: string }
+      - { name: cta_tekst, label: "Dno stranice – tekst", type: text }
+      - { name: cta_gumb, label: "Dno stranice – tekst na gumbu", type: string }
+
+  # ---------- POČETNA ----------
+  - name: pocetna
+    label: "🏠 Početna stranica"
+    type: file
+    path: content/pocetna.json
+    fields:
+      - { name: hero_oznaka, label: "Vrh – mala oznaka", type: string }
+      - { name: hero_naslov, label: "Vrh – naslov (1. red)", type: string }
+      - { name: hero_istaknuto, label: "Vrh – naslov (2. red, u boji)", type: string }
+      - { name: hero_tekst, label: "Vrh – tekst", type: text }
+      - { name: onama_oznaka, label: "O nama – mala oznaka", type: string }
+      - { name: onama_naslov, label: "O nama – naslov", type: string }
+      - { name: onama_istaknuto, label: "O nama – istaknuti dio naslova", type: string }
+      - { name: onama_tekst1, label: "O nama – 1. odlomak", type: text }
+      - { name: onama_tekst2, label: "O nama – 2. odlomak", type: text }
+      - { name: usluge_oznaka, label: "Usluge – mala oznaka", type: string }
+      - { name: usluge_naslov, label: "Usluge – naslov", type: string }
+      - { name: usluge_istaknuto, label: "Usluge – istaknuti dio naslova", type: string }
+      - { name: klijenti_oznaka, label: "Klijenti – mala oznaka", type: string }
+      - { name: klijenti_naslov, label: "Klijenti – naslov", type: string }
+      - { name: klijenti_istaknuto, label: "Klijenti – istaknuti dio naslova", type: string }
+      - { name: cta_oznaka, label: "Dno – mala oznaka", type: string }
+      - { name: cta_naslov, label: "Dno – naslov", type: string }
+      - { name: cta_istaknuto, label: "Dno – istaknuti dio", type: string }
+      - { name: cta_tekst, label: "Dno – tekst", type: text }
+      - { name: cta_gumb, label: "Dno – tekst na gumbu", type: string }
+
+  # ---------- O NAMA ----------
+  - name: o-nama
+    label: "👋 O nama"
+    type: file
+    path: content/o-nama.json
+    fields:
+      - { name: hero_oznaka, label: "Vrh – mala oznaka", type: string }
+      - { name: hero_naslov, label: "Vrh – naslov", type: string }
+      - { name: hero_istaknuto, label: "Vrh – istaknuti dio naslova", type: string }
+      - { name: hero_tekst, label: "Vrh – tekst", type: text }
+      - { name: mindset_oznaka, label: "Mindset – mala oznaka", type: string }
+      - { name: mindset_naslov, label: "Mindset – naslov", type: string }
+      - { name: mindset_istaknuto, label: "Mindset – istaknuti dio naslova", type: string }
+      - { name: mindset_tekst1, label: "Mindset – 1. odlomak", type: text }
+      - { name: mindset_tekst2, label: "Mindset – 2. odlomak", type: text }
+      - { name: vrijednosti_oznaka, label: "Vrijednosti – mala oznaka", type: string }
+      - { name: vrijednosti_naslov, label: "Vrijednosti – naslov", type: string }
+      - { name: vrijednosti_istaknuto, label: "Vrijednosti – istaknuti dio naslova", type: string }
+      - name: vrijednosti
+        label: "Vrijednosti"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{naslov}" } }
+        fields:
+          - { name: naslov, label: "Naslov", type: string }
+          - { name: tekst, label: "Tekst", type: text }
+      - { name: proces_oznaka, label: "Proces – mala oznaka", type: string }
+      - { name: proces_naslov, label: "Proces – naslov", type: string }
+      - { name: proces_istaknuto, label: "Proces – istaknuti dio naslova", type: string }
+      - name: proces
+        label: "Koraci procesa"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{naslov}" } }
+        fields:
+          - { name: naslov, label: "Naslov", type: string }
+          - { name: tekst, label: "Tekst", type: text }
+      - { name: cta_oznaka, label: "Dno – mala oznaka", type: string }
+      - { name: cta_naslov, label: "Dno – naslov", type: string }
+      - { name: cta_istaknuto, label: "Dno – istaknuti dio", type: string }
+      - { name: cta_tekst, label: "Dno – tekst", type: text }
+      - { name: cta_gumb, label: "Dno – tekst na gumbu", type: string }
+
+  # ---------- KONTAKT ----------
+  - name: kontakt
+    label: "✉️ Kontakt stranica"
+    type: file
+    path: content/kontakt.json
+    fields:
+      - { name: hero_oznaka, label: "Vrh – mala oznaka", type: string }
+      - { name: hero_naslov, label: "Vrh – naslov", type: string }
+      - { name: hero_istaknuto, label: "Vrh – istaknuti dio naslova", type: string }
+      - { name: hero_tekst, label: "Vrh – tekst", type: text }
+      - { name: info_oznaka, label: "Info – mala oznaka", type: string }
+      - { name: info_naslov, label: "Info – naslov", type: string }
+      - { name: info_istaknuto, label: "Info – istaknuti dio naslova", type: string }
+      - { name: info_tekst, label: "Info – tekst", type: text }
+      - { name: forma_naslov, label: "Naslov forme", type: string }
+
+  # ---------- OPĆE ----------
+  - name: opce
+    label: "⚙️ Kontakt podaci, mreže i statistike"
+    type: file
+    path: content/opce.json
+    fields:
+      - { name: email, label: "Email", type: string }
+      - { name: telefon, label: "Telefon", type: string }
+      - { name: radno_vrijeme, label: "Radno vrijeme", type: string }
+      - { name: lokacija, label: "Lokacija", type: string }
+      - { name: footer_opis, label: "Opis u footeru", type: text }
+      - { name: facebook, label: "Facebook link", type: string }
+      - { name: instagram, label: "Instagram link", type: string }
+      - { name: linkedin, label: "LinkedIn link", type: string }
+      - { name: tiktok, label: "TikTok link", type: string }
+      - { name: traka, label: "Pokretna traka (riječi)", type: string, list: true }
+      - name: statistike
+        label: "Statistike (brojke)"
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{broj} – {opis}" } }
+        fields:
+          - { name: broj, label: "Broj", type: string }
+          - { name: opis, label: "Opis", type: string }

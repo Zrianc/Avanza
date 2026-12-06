@@ -49,46 +49,27 @@
 <body>
 <div id="nav-placeholder"></div>
 
-<!-- PAGE HERO -->
 <div class="page-hero">
   <div class="page-hero-inner">
-    <span class="eyebrow">O nama</span>
-    <h1>Avanza je više način<br>razmišljanja <span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">nego agencija</span></h1>
-    <p>Moderna i dinamična digitalna marketinška agencija posvećena rastu i napretku, bazirana u Zagrebu.</p>
+    <span class="eyebrow" data-c="hero_oznaka"></span>
+    <h1><span data-c="hero_naslov"></span> <span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" data-c="hero_istaknuto"></span></h1>
+    <p data-c="hero_tekst"></p>
   </div>
 </div>
 
-<!-- MARQUEE -->
-<div id="marquee"></div>
+<div class="marquee-slot"></div>
 
 <!-- MINDSET -->
 <section class="section">
   <div class="section-inner">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;">
+    <div class="mindset-grid">
       <div class="fade-up">
-        <span class="eyebrow">Avanzin mindset</span>
-        <h2 class="section-title" style="margin-bottom:24px;">Rast temeljen na <span class="accent">razumijevanju</span></h2>
-        <p class="section-sub" style="margin-bottom:16px;">Avanza je rast — temeljen na razumijevanju, posvećenosti, strategiji i kreativnosti. Razumijemo dinamiku digitalnog svijeta i pomažemo Vam da se istaknete.</p>
-        <p class="section-sub">Kroz promišljene strategije i personalizirane kampanje pomažemo Vam da se povežete s pravom publikom i pretvorite svoje ideje i vizije u uspjeh.</p>
+        <span class="eyebrow" data-c="mindset_oznaka"></span>
+        <h2 class="section-title" style="margin-bottom:24px;"><span data-c="mindset_naslov"></span> <span class="accent" data-c="mindset_istaknuto"></span></h2>
+        <p class="section-sub" style="margin-bottom:16px;" data-c="mindset_tekst1"></p>
+        <p class="section-sub" data-c="mindset_tekst2"></p>
       </div>
-      <div class="fade-up" style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
-        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:28px;text-align:center;">
-          <div style="font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">50+</div>
-          <div style="color:var(--grey);font-size:.8rem;margin-top:6px;">Zadovoljnih klijenata</div>
-        </div>
-        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:28px;text-align:center;">
-          <div style="font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">3×</div>
-          <div style="color:var(--grey);font-size:.8rem;margin-top:6px;">Prosječni rast dosega</div>
-        </div>
-        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:28px;text-align:center;">
-          <div style="font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">100%</div>
-          <div style="color:var(--grey);font-size:.8rem;margin-top:6px;">Predanost rezultatima</div>
-        </div>
-        <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:28px;text-align:center;">
-          <div style="font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Zagreb</div>
-          <div style="color:var(--grey);font-size:.8rem;margin-top:6px;">Baza agencije</div>
-        </div>
-      </div>
+      <div class="fade-up stat-cards" data-list="statistike-kartice"></div>
     </div>
   </div>
 </section>
@@ -97,26 +78,10 @@
 <section class="section section-dark">
   <div class="section-inner">
     <div class="fade-up" style="margin-bottom:48px;">
-      <span class="eyebrow">Naše vrijednosti</span>
-      <h2 class="section-title">Što nas <span class="accent">pokreće</span></h2>
+      <span class="eyebrow" data-c="vrijednosti_oznaka"></span>
+      <h2 class="section-title"><span data-c="vrijednosti_naslov"></span> <span class="accent" data-c="vrijednosti_istaknuto"></span></h2>
     </div>
-    <div class="values-grid">
-      <div class="card fade-up">
-        <div class="card-num">01</div>
-        <div class="card-title">Razumijevanje</div>
-        <p class="card-text">Prije nego što krenemo stvarati, razumijemo — Vaše ciljeve, publiku i tržište. Na toj podlozi gradimo sve ostalo.</p>
-      </div>
-      <div class="card fade-up">
-        <div class="card-num">02</div>
-        <div class="card-title">Posvećenost</div>
-        <p class="card-text">Svaki projekt tretiramo kao da je naš vlastiti. Vaš uspjeh je naš uspjeh — to nije samo slogan, to je naš način rada.</p>
-      </div>
-      <div class="card fade-up">
-        <div class="card-num">03</div>
-        <div class="card-title">Kreativnost</div>
-        <p class="card-text">Tražimo neočekivane kutove i svježe ideje. Brendovi koji ostaju u sjećanju nisu nastali slijeđenjem trendova nego stvaranjem novih.</p>
-      </div>
-    </div>
+    <div class="values-grid" data-list="vrijednosti"></div>
   </div>
 </section>
 
@@ -124,59 +89,24 @@
 <section class="section">
   <div class="section-inner">
     <div class="fade-up" style="margin-bottom:48px;">
-      <span class="eyebrow">Kako radimo</span>
-      <h2 class="section-title">Naš <span class="accent">proces</span></h2>
+      <span class="eyebrow" data-c="proces_oznaka"></span>
+      <h2 class="section-title"><span data-c="proces_naslov"></span> <span class="accent" data-c="proces_istaknuto"></span></h2>
     </div>
-    <div class="process-list">
-      <div class="process-item fade-up">
-        <div class="process-num">01</div>
-        <div class="process-content">
-          <h4>Slušamo i razumijemo</h4>
-          <p>Svaki angažman počinje dubokim razumijevanjem Vaše marke, ciljeva i izazova.</p>
-        </div>
-      </div>
-      <div class="process-item fade-up">
-        <div class="process-num">02</div>
-        <div class="process-content">
-          <h4>Razvijamo strategiju</h4>
-          <p>Na temelju istraživanja i podataka kreiramo personaliziranu strategiju rasta.</p>
-        </div>
-      </div>
-      <div class="process-item fade-up">
-        <div class="process-num">03</div>
-        <div class="process-content">
-          <h4>Kreiramo i provodimo</h4>
-          <p>Naš tim pretvara strategiju u kreativne kampanje koje privlače i konvertiraju.</p>
-        </div>
-      </div>
-      <div class="process-item fade-up">
-        <div class="process-num">04</div>
-        <div class="process-content">
-          <h4>Mjerimo i optimiziramo</h4>
-          <p>Pratimo rezultate i kontinuirano optimiziramo kako bismo osigurali maksimalan povrat.</p>
-        </div>
-      </div>
-    </div>
+    <div class="process-list" data-list="proces"></div>
   </div>
 </section>
 
-<!-- CTA -->
 <section class="section section-dark" style="text-align:center;">
   <div class="section-inner">
-    <span class="eyebrow">Idemo zajedno</span>
-    <h2 class="section-title fade-up" style="margin:0 auto 20px;">Rast počinje <span class="accent">razgovorom</span></h2>
-    <p class="fade-up" style="color:var(--grey);font-size:1.05rem;max-width:480px;margin:0 auto 36px;">Zakažite besplatne konzultacije s našim timom i napravimo prve pametne poteze, zajedno.</p>
-    <div class="fade-up"><a href="kontakt.html" class="btn-primary">Kontaktirajte nas &rarr;</a></div>
+    <span class="eyebrow" data-c="cta_oznaka"></span>
+    <h2 class="section-title fade-up" style="margin:0 auto 20px;"><span data-c="cta_naslov"></span> <span class="accent" data-c="cta_istaknuto"></span></h2>
+    <p class="fade-up" style="color:var(--grey);font-size:1.05rem;max-width:480px;margin:0 auto 36px;" data-c="cta_tekst"></p>
+    <div class="fade-up"><a href="kontakt.html" class="btn-primary"><span data-c="cta_gumb"></span> &rarr;</a></div>
   </div>
 </section>
 
 <div id="footer-placeholder"></div>
 <script src="shared.js"></script>
-<script>
-  renderNav('o-nama.html');
-  renderFooter();
-  document.getElementById('marquee').innerHTML = renderMarquee();
-  initAnimations();
-</script>
+<script>initPage('o-nama.html', 'o-nama');</script>
 </body>
 </html>

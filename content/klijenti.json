@@ -1,0 +1,71 @@
+{
+  "hero_oznaka": "Naši klijenti",
+  "hero_naslov": "Brendovi koji nam",
+  "hero_istaknuto": "vjeruju",
+  "hero_tekst": "Ponosni smo na dugoročne odnose s klijentima koji su prepoznali vrijednost strateškog pristupa marketingu.",
+  "klijenti_oznaka": "Samo neki Avanzini klijenti",
+  "klijenti_naslov": "S kim",
+  "klijenti_istaknuto": "surađujemo",
+  "klijenti": [
+    {
+      "naziv": "Botanist",
+      "logo": "",
+      "link": ""
+    },
+    {
+      "naziv": "Pablo's",
+      "logo": "",
+      "link": ""
+    },
+    {
+      "naziv": "Sundial",
+      "logo": "",
+      "link": ""
+    },
+    {
+      "naziv": "Escont Partners",
+      "logo": "",
+      "link": ""
+    },
+    {
+      "naziv": "Svibanj",
+      "logo": "",
+      "link": ""
+    },
+    {
+      "naziv": "Medikol",
+      "logo": "",
+      "link": ""
+    },
+    {
+      "naziv": "4RW",
+      "logo": "",
+      "link": ""
+    }
+  ],
+  "recenzije_oznaka": "Client feedback",
+  "recenzije_naslov": "Ne vjerujte samo",
+  "recenzije_istaknuto": "nama",
+  "recenzije": [
+    {
+      "tekst": "Avanza je napravila izvanredan posao u redesignu naše prisutnosti i produkciji kampanje. Rezultati su nevjerojatni — tim koji zna što radi.",
+      "ime": "XY",
+      "firma": "Naziv firme"
+    },
+    {
+      "tekst": "Marketing je i umjetnost i znanost, i Avanza je majstor u obome. Bez njihove pomoći naše kampanje ne bi dostigle razine koje smo postigli.",
+      "ime": "XY",
+      "firma": "Naziv firme"
+    },
+    {
+      "tekst": "Pravo iskustvo pune usluge. Avanza je bila profesionalni partner od prvog dana. Razumjeli su viziju naše kompanije i vodili fantastičan rebranding.",
+      "ime": "XY",
+      "firma": "Naziv firme"
+    }
+  ],
+  "cta_oznaka": "Pridružite se",
+  "cta_naslov": "Postanite naš",
+  "cta_istaknuto": "sljedeći uspjeh",
+  "cta_tekst": "Razgovarajmo o tome kako Avanza može pomoći Vašem brendu da raste.",
+  "cta_gumb": "Kontaktirajte nas"
+}

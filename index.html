@@ -129,7 +129,6 @@
 </style>
 </head>
 <body>
-
 <div id="nav-placeholder"></div>
 
 <!-- HERO -->
@@ -137,33 +136,28 @@
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-content">
-    <div class="hero-badge">Digitalna marketinška agencija · Zagreb</div>
-    <h1>Marketinška<br><span class="grad">strast za rast</span></h1>
-    <p class="hero-sub">Avanza je više način razmišljanja nego agencija. Avanza je rast — temeljen na razumijevanju, posvećenosti, strategiji i kreativnosti.</p>
+    <div class="hero-badge" data-c="hero_oznaka"></div>
+    <h1><span data-c="hero_naslov"></span><br><span class="grad" data-c="hero_istaknuto"></span></h1>
+    <p class="hero-sub" data-c="hero_tekst"></p>
     <div class="hero-actions">
       <a href="kontakt.html" class="btn-primary">Besplatne konzultacije &rarr;</a>
       <a href="usluge.html" class="btn-secondary">Naše usluge</a>
     </div>
-    <div class="hero-stats">
-      <div><div class="stat-num">50+</div><div class="stat-label">Zadovoljnih klijenata</div></div>
-      <div><div class="stat-num">3×</div><div class="stat-label">Prosječni rast dosega</div></div>
-      <div><div class="stat-num">100%</div><div class="stat-label">Predanost rezultatima</div></div>
-    </div>
+    <div class="hero-stats" data-list="statistike"></div>
   </div>
 </section>
 
-<!-- MARQUEE -->
-<div id="marquee-home"></div>
+<div class="marquee-slot"></div>
 
 <!-- O NAMA PREVIEW -->
 <section class="section about-preview">
   <div class="section-inner">
     <div class="about-grid">
       <div class="about-text fade-up">
-        <span class="eyebrow">Avanzin mindset</span>
-        <h2 class="section-title">Dobrodošli u svijet <span class="accent">Avanze</span></h2>
-        <p>Moderna i dinamična agencija koja razumije dinamiku digitalnog svijeta. Kroz promišljene strategije i personalizirane kampanje pomažemo Vam da se istaknete i povežete s pravom publikom.</p>
-        <p>Rast počinje razumijevanjem. Svaki brend ima ritam, energiju i cilj — a mi ih spajamo kroz strategiju, sadržaj i analitiku.</p>
+        <span class="eyebrow" data-c="onama_oznaka"></span>
+        <h2 class="section-title"><span data-c="onama_naslov"></span> <span class="accent" data-c="onama_istaknuto"></span></h2>
+        <p data-c="onama_tekst1"></p>
+        <p data-c="onama_tekst2"></p>
         <a href="o-nama.html" class="link-arrow">Više o nama &rarr;</a>
       </div>
       <div class="about-visual fade-up">
@@ -182,56 +176,40 @@
   <div class="section-inner">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px;flex-wrap:wrap;gap:20px;" class="fade-up">
       <div>
-        <span class="eyebrow">Avanzin stil</span>
-        <h2 class="section-title">Personalizirana marketinška <span class="accent">rješenja</span></h2>
+        <span class="eyebrow" data-c="usluge_oznaka"></span>
+        <h2 class="section-title"><span data-c="usluge_naslov"></span> <span class="accent" data-c="usluge_istaknuto"></span></h2>
       </div>
       <a href="usluge.html" class="btn-secondary">Sve usluge</a>
     </div>
-    <div class="services-preview-grid">
-      <a href="usluge.html" class="service-mini fade-up">
-        <div class="num">01</div>
-        <div class="name">Marketing</div>
-        <div class="desc">Podatke, strategiju i emociju u službi Vašeg brenda.</div>
-      </a>
-      <a href="usluge.html" class="service-mini fade-up">
-        <div class="num">02</div>
-        <div class="name">Kreativa</div>
-        <div class="desc">Vizuali koji grade kredibilitet i povezanost s publikom.</div>
-      </a>
-      <a href="usluge.html" class="service-mini fade-up">
-        <div class="num">03</div>
-        <div class="name">Strategija</div>
-        <div class="desc">Razumijemo ciljeve, publiku i tržište. Gradimo plan.</div>
-      </a>
-      <a href="usluge.html" class="service-mini fade-up">
-        <div class="num">04</div>
-        <div class="name">Growth</div>
-        <div class="desc">Rast kroz analizu, optimizaciju i posvećenost.</div>
-      </a>
-    </div>
+    <div class="services-preview-grid" data-list="usluge-kratko"></div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="section cta">
+<!-- KLIJENTI -->
+<section class="section">
   <div class="section-inner">
-    <span class="eyebrow">Razgovarajmo</span>
-    <h2 class="section-title fade-up">Rast počinje <span class="accent">razgovorom</span></h2>
-    <p class="fade-up">Zakažite besplatne konzultacije s našim timom i napravimo prve pametne poteze, zajedno.</p>
-    <div class="fade-up">
-      <a href="kontakt.html" class="btn-primary">Kontaktirajte nas &rarr;</a>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:40px;flex-wrap:wrap;gap:20px;" class="fade-up">
+      <div>
+        <span class="eyebrow" data-c="klijenti_oznaka"></span>
+        <h2 class="section-title"><span data-c="klijenti_naslov"></span> <span class="accent" data-c="klijenti_istaknuto"></span></h2>
+      </div>
+      <a href="klijenti.html" class="btn-secondary">Svi klijenti</a>
     </div>
+    <div class="logos-grid fade-up" data-list="klijenti"></div>
+  </div>
+</section>
+
+<section class="section section-dark" style="text-align:center;">
+  <div class="section-inner">
+    <span class="eyebrow" data-c="cta_oznaka"></span>
+    <h2 class="section-title fade-up" style="margin:0 auto 20px;"><span data-c="cta_naslov"></span> <span class="accent" data-c="cta_istaknuto"></span></h2>
+    <p class="fade-up" style="color:var(--grey);font-size:1.05rem;max-width:480px;margin:0 auto 36px;" data-c="cta_tekst"></p>
+    <div class="fade-up"><a href="kontakt.html" class="btn-primary"><span data-c="cta_gumb"></span> &rarr;</a></div>
   </div>
 </section>
 
 <div id="footer-placeholder"></div>
-
 <script src="shared.js"></script>
-<script>
-  renderNav('index.html');
-  renderFooter();
-  document.getElementById('marquee-home').innerHTML = renderMarquee();
-  initAnimations();
-</script>
+<script>initPage('index.html', 'pocetna');</script>
 </body>
 </html>

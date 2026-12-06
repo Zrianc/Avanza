@@ -1,0 +1,39 @@
+{
+  "email": "ana@avanza.hr",
+  "telefon": "+385 98 911 4147",
+  "radno_vrijeme": "Pon – Pet, 09:00 – 17:00",
+  "lokacija": "Zagreb, Hrvatska",
+  "footer_opis": "Moderna i dinamična digitalna marketinška agencija posvećena rastu i napretku, bazirana u Zagrebu.",
+  "facebook": "https://www.facebook.com/profile.php?id=61582886081194",
+  "instagram": "https://www.instagram.com/avanza.hr/",
+  "linkedin": "https://linkedin.com/company/avanza-agency",
+  "tiktok": "https://www.tiktok.com/@avanza.hr",
+  "traka": [
+    "Strategija",
+    "Marketing",
+    "Kreativa",
+    "Growth",
+    "Brend",
+    "Digitalni rast",
+    "Sadržaj",
+    "Analitika"
+  ],
+  "statistike": [
+    {
+      "broj": "50+",
+      "opis": "Zadovoljnih klijenata"
+    },
+    {
+      "broj": "3×",
+      "opis": "Prosječni rast dosega"
+    },
+    {
+      "broj": "100%",
+      "opis": "Predanost rezultatima"
+    },
+    {
+      "broj": "Zagreb",
+      "opis": "Baza agencije"
+    }
+  ]
+}

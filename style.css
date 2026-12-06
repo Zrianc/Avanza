@@ -319,3 +319,44 @@ footer {
   .section { padding: 70px 5%; }
   .page-hero { padding: 120px 5% 60px; }
 }
+
+/* ===== KLIJENTI – LOGOTIPOVI (uređuju se kroz Pages CMS) ===== */
+.logos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+}
+.client-logo {
+  height: 96px;
+  display: flex; align-items: center; justify-content: center;
+  padding: 18px 22px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: rgba(255,255,255,0.75);
+  font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1rem;
+  text-align: center; text-decoration: none;
+  transition: all 0.3s;
+}
+.client-logo img {
+  max-width: 100%; max-height: 56px; object-fit: contain;
+  filter: grayscale(1) brightness(1.6); opacity: 0.8;
+  transition: all 0.3s;
+}
+.client-logo:hover { border-color: rgba(230,48,18,0.4); background: rgba(230,48,18,0.06); color: var(--white); transform: translateY(-3px); }
+.client-logo:hover img { filter: none; opacity: 1; }
+
+/* ===== STATISTIKE – KARTICE (O nama) ===== */
+.mindset-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.stat-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.stat-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 28px; text-align: center; }
+.stat-card-num {
+  font-family: 'Syne', sans-serif; font-size: 2.4rem; font-weight: 800;
+  background: var(--grad-text); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.stat-card-label { color: var(--grey); font-size: .8rem; margin-top: 6px; }
+@media (max-width: 900px) { .mindset-grid { grid-template-columns: 1fr; gap: 40px; } }
+
+/* sadržaj se učitava iz /content – lagani fade-in da ne "trepne" */
+body { opacity: 0; transition: opacity .3s ease; }
+body.loaded { opacity: 1; }

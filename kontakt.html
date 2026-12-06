@@ -58,91 +58,40 @@
 
 <div class="page-hero">
   <div class="page-hero-inner">
-    <span class="eyebrow">Razgovarajmo</span>
-    <h1>Rast počinje <span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">razgovorom</span></h1>
-    <p>Zakažite besplatne konzultacije s našim timom i napravimo prve pametne poteze, zajedno.</p>
+    <span class="eyebrow" data-c="hero_oznaka"></span>
+    <h1><span data-c="hero_naslov"></span> <span style="background:var(--grad-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" data-c="hero_istaknuto"></span></h1>
+    <p data-c="hero_tekst"></p>
   </div>
 </div>
 
-<div id="marquee"></div>
+<div class="marquee-slot"></div>
 
 <section class="section">
   <div class="section-inner">
     <div class="kontakt-grid">
-      <!-- INFO -->
       <div class="fade-up">
-        <span class="eyebrow">Kontakt informacije</span>
-        <h2 class="section-title" style="margin-bottom:8px;">Tu smo za <span class="accent">Vas</span></h2>
-        <p style="color:var(--grey);font-size:.95rem;margin-bottom:8px;">Pošaljite nam poruku ili nas kontaktirajte direktno. Odgovaramo u roku 24 sata.</p>
+        <span class="eyebrow" data-c="info_oznaka"></span>
+        <h2 class="section-title" style="margin-bottom:8px;"><span data-c="info_naslov"></span> <span class="accent" data-c="info_istaknuto"></span></h2>
+        <p style="color:var(--grey);font-size:.95rem;margin-bottom:8px;" data-c="info_tekst"></p>
         <div class="info-items">
-          <div class="info-item">
-            <div class="info-icon">✉</div>
-            <div>
-              <div class="info-label">Email</div>
-              <div class="info-val"><a href="mailto:ana@avanza.hr">ana@avanza.hr</a></div>
-            </div>
-          </div>
-          <div class="info-item">
-            <div class="info-icon">📞</div>
-            <div>
-              <div class="info-label">Telefon</div>
-              <div class="info-val"><a href="tel:+385989114147">+385 98 911 4147</a></div>
-            </div>
-          </div>
-          <div class="info-item">
-            <div class="info-icon">🕐</div>
-            <div>
-              <div class="info-label">Radno vrijeme</div>
-              <div class="info-val">Pon – Pet, 09:00 – 17:00</div>
-            </div>
-          </div>
-          <div class="info-item">
-            <div class="info-icon">📍</div>
-            <div>
-              <div class="info-label">Lokacija</div>
-              <div class="info-val">Zagreb, Hrvatska</div>
-            </div>
-          </div>
+          <div class="info-item"><div class="info-icon">✉</div><div><div class="info-label">Email</div><div class="info-val"><a data-mail data-o="email"></a></div></div></div>
+          <div class="info-item"><div class="info-icon">📞</div><div><div class="info-label">Telefon</div><div class="info-val"><a data-tel data-o="telefon"></a></div></div></div>
+          <div class="info-item"><div class="info-icon">🕐</div><div><div class="info-label">Radno vrijeme</div><div class="info-val" data-o="radno_vrijeme"></div></div></div>
+          <div class="info-item"><div class="info-icon">📍</div><div><div class="info-label">Lokacija</div><div class="info-val" data-o="lokacija"></div></div></div>
         </div>
       </div>
 
-      <!-- FORM -->
       <div class="form-card fade-up">
-        <h3>Pošaljite nam poruku</h3>
+        <h3 data-c="forma_naslov"></h3>
         <div class="form-row">
-          <div class="form-group">
-            <label>Ime</label>
-            <input type="text" placeholder="Vaše ime" />
-          </div>
-          <div class="form-group">
-            <label>Prezime</label>
-            <input type="text" placeholder="Vaše prezime" />
-          </div>
+          <div class="form-group"><label>Ime</label><input type="text" placeholder="Vaše ime" /></div>
+          <div class="form-group"><label>Prezime</label><input type="text" placeholder="Vaše prezime" /></div>
         </div>
-        <div class="form-group">
-          <label>Email</label>
-          <input type="email" placeholder="vas@email.com" />
-        </div>
-        <div class="form-group">
-          <label>Kompanija</label>
-          <input type="text" placeholder="Naziv kompanije" />
-        </div>
-        <div class="form-group">
-          <label>Zanima me</label>
-          <select>
-            <option value="">Odaberite uslugu...</option>
-            <option>Marketing</option>
-            <option>Kreativa</option>
-            <option>Strategija</option>
-            <option>Growth</option>
-            <option>Sve usluge</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>Poruka</label>
-          <textarea placeholder="Recite nam nešto o Vašem projektu..."></textarea>
-        </div>
-        <a href="mailto:ana@avanza.hr" class="btn-primary form-submit" style="justify-content:center;">Pošaljite poruku &rarr;</a>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="vas@email.com" /></div>
+        <div class="form-group"><label>Kompanija</label><input type="text" placeholder="Naziv kompanije" /></div>
+        <div class="form-group"><label>Zanima me</label><select data-list="usluge-odabir"></select></div>
+        <div class="form-group"><label>Poruka</label><textarea placeholder="Recite nam nešto o Vašem projektu..."></textarea></div>
+        <a data-mail class="btn-primary form-submit" style="justify-content:center;">Pošaljite poruku &rarr;</a>
       </div>
     </div>
   </div>
@@ -150,11 +99,6 @@
 
 <div id="footer-placeholder"></div>
 <script src="shared.js"></script>
-<script>
-  renderNav('kontakt.html');
-  renderFooter();
-  document.getElementById('marquee').innerHTML = renderMarquee();
-  initAnimations();
-</script>
+<script>initPage('kontakt.html', 'kontakt');</script>
 </body>
 </html>

@@ -1,0 +1,54 @@
+{
+  "hero_oznaka": "O nama",
+  "hero_naslov": "Avanza je više način razmišljanja",
+  "hero_istaknuto": "nego agencija",
+  "hero_tekst": "Moderna i dinamična digitalna marketinška agencija posvećena rastu i napretku, bazirana u Zagrebu.",
+  "mindset_oznaka": "Avanzin mindset",
+  "mindset_naslov": "Rast temeljen na",
+  "mindset_istaknuto": "razumijevanju",
+  "mindset_tekst1": "Avanza je rast — temeljen na razumijevanju, posvećenosti, strategiji i kreativnosti. Razumijemo dinamiku digitalnog svijeta i pomažemo Vam da se istaknete.",
+  "mindset_tekst2": "Kroz promišljene strategije i personalizirane kampanje pomažemo Vam da se povežete s pravom publikom i pretvorite svoje ideje i vizije u uspjeh.",
+  "vrijednosti_oznaka": "Naše vrijednosti",
+  "vrijednosti_naslov": "Što nas",
+  "vrijednosti_istaknuto": "pokreće",
+  "vrijednosti": [
+    {
+      "naslov": "Razumijevanje",
+      "tekst": "Prije nego što krenemo stvarati, razumijemo — Vaše ciljeve, publiku i tržište. Na toj podlozi gradimo sve ostalo."
+    },
+    {
+      "naslov": "Posvećenost",
+      "tekst": "Svaki projekt tretiramo kao da je naš vlastiti. Vaš uspjeh je naš uspjeh — to nije samo slogan, to je naš način rada."
+    },
+    {
+      "naslov": "Kreativnost",
+      "tekst": "Tražimo neočekivane kutove i svježe ideje. Brendovi koji ostaju u sjećanju nisu nastali slijeđenjem trendova nego stvaranjem novih."
+    }
+  ],
+  "proces_oznaka": "Kako radimo",
+  "proces_naslov": "Naš",
+  "proces_istaknuto": "proces",
+  "proces": [
+    {
+      "naslov": "Slušamo i razumijemo",
+      "tekst": "Svaki angažman počinje dubokim razumijevanjem Vaše marke, ciljeva i izazova."
+    },
+    {
+      "naslov": "Razvijamo strategiju",
+      "tekst": "Na temelju istraživanja i podataka kreiramo personaliziranu strategiju rasta."
+    },
+    {
+      "naslov": "Kreiramo i provodimo",
+      "tekst": "Naš tim pretvara strategiju u kreativne kampanje koje privlače i konvertiraju."
+    },
+    {
+      "naslov": "Mjerimo i optimiziramo",
+      "tekst": "Pratimo rezultate i kontinuirano optimiziramo kako bismo osigurali maksimalan povrat."
+    }
+  ],
+  "cta_oznaka": "Idemo zajedno",
+  "cta_naslov": "Rast počinje",
+  "cta_istaknuto": "razgovorom",
+  "cta_tekst": "Zakažite besplatne konzultacije s našim timom i napravimo prve pametne poteze, zajedno.",
+  "cta_gumb": "Kontaktirajte nas"
+}
