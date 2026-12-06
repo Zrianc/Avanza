@@ -8,6 +8,7 @@
       "naziv": "Marketing",
       "kratki_opis": "Podatke, strategiju i emociju u službi Vašeg brenda.",
       "opis": "Naš pristup kombinira podatke, strategiju i emociju kako bi Vaš brend postao nešto o čemu se priča, dijeli i pamti.",
+      "cijena": "",
       "stavke": [
         "Upravljanje društvenim mrežama",
         "Plaćene kampanje (Meta, Google)",
@@ -20,6 +21,7 @@
       "naziv": "Kreativa",
       "kratki_opis": "Vizuali koji grade kredibilitet i povezanost s publikom.",
       "opis": "Naša kreativa je miks profesionalnog i prirodnog, kako bi se istovremeno gradili kredibilitet i povezanost publike s brendom.",
+      "cijena": "",
       "stavke": [
         "Vizualni identitet i branding",
         "Foto i video produkcija",
@@ -32,6 +34,7 @@
       "naziv": "Strategija",
       "kratki_opis": "Razumijemo ciljeve, publiku i tržište. Gradimo plan.",
       "opis": "Prije nego što krenemo stvarati, razumijemo — Vaše ciljeve, publiku i tržište. Na toj podlozi gradimo plan koji donosi rezultate.",
+      "cijena": "",
       "stavke": [
         "Analiza tržišta i konkurencije",
         "Definiranje ciljne publike",
@@ -44,6 +47,7 @@
       "naziv": "Growth",
       "kratki_opis": "Rast kroz analizu, optimizaciju i posvećenost.",
       "opis": "Rast se ne događa slučajno. Mi ga gradimo analizom, optimizacijom, posvećenošću i sveobuhvatnošću.",
+      "cijena": "",
       "stavke": [
         "Growth hacking strategije",
         "Conversion rate optimizacija",

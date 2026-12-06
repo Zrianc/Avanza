@@ -110,6 +110,7 @@ const LISTS = {
       <div class="usluga-title">${esc(u.naziv)}</div>
       <p class="usluga-desc">${esc(u.opis)}</p>
       <ul class="usluga-features">${(u.stavke || []).map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      ${u.cijena ? `<div class="usluga-cijena">${esc(u.cijena)}</div>` : ''}
       <a href="kontakt.html" class="usluga-link">Zatraži ponudu &rarr;</a>
     </div>`),
 

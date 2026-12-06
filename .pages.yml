@@ -73,6 +73,7 @@ content:
           - { name: naziv, label: "Naziv usluge", type: string, required: true }
           - { name: kratki_opis, label: "Kratki opis (početna stranica)", type: string }
           - { name: opis, label: "Duži opis (stranica Usluge)", type: text }
+          - { name: cijena, label: "Cijena (nije obavezno)", type: string, description: "npr. 'od 300 €/mj' ili 'od 500 €'. Ako ostane prazno, cijena se ne prikazuje." }
           - { name: stavke, label: "Stavke (popis s kvačicama)", type: string, list: true }
       - { name: cta_oznaka, label: "Dno stranice – mala oznaka", type: string }
       - { name: cta_naslov, label: "Dno stranice – naslov", type: string }
