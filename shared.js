@@ -6,7 +6,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<'
 const num = (i) => String(i + 1).padStart(2, '0');
 const telHref = (t) => 'tel:' + String(t || '').replace(/[^\d+]/g, '');
 
-// ===== Eventi / članci =====
+// ===== Događaji / članci =====
 const slugify = (s) => String(s || '').toLowerCase()
   .replace(/[čć]/g, 'c').replace(/đ/g, 'd').replace(/š/g, 's').replace(/ž/g, 'z')
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -52,7 +52,7 @@ function renderClanak(d) {
   const c = clanci.find(x => x.slug === slug);
   const el = document.getElementById('clanak');
   if (!c) {
-    el.innerHTML = `<div class="article-head"><div class="article-inner"><h1>Članak nije pronađen</h1><p style="margin-top:20px;"><a class="link-arrow" href="eventi.html">&larr; Svi eventi</a></p></div></div>`;
+    el.innerHTML = `<div class="article-head"><div class="article-inner"><h1>Članak nije pronađen</h1><p style="margin-top:20px;"><a class="link-arrow" href="dogadaji.html">&larr; Svi događaji</a></p></div></div>`;
     return;
   }
   document.title = `${c.naslov} — Avanza`;
@@ -63,7 +63,7 @@ function renderClanak(d) {
   el.innerHTML = `
     <div class="article-head">
       <div class="article-inner">
-        <a class="article-back" href="eventi.html">&larr; Svi eventi</a>
+        <a class="article-back" href="dogadaji.html">&larr; Svi događaji</a>
         <div class="event-meta">${esc(datumHR(c.datum))}${c.lokacija ? ' · ' + esc(c.lokacija) : ''}</div>
         <h1>${esc(c.naslov)}</h1>
         ${c.kratki_opis ? `<p class="article-lead">${esc(c.kratki_opis)}</p>` : ''}
@@ -78,7 +78,7 @@ function renderClanak(d) {
     ${ostali.length ? `
     <section class="section section-dark">
       <div class="section-inner">
-        <h2 class="section-title" style="margin-bottom:40px;">Još <span class="accent">eventa</span></h2>
+        <h2 class="section-title" style="margin-bottom:40px;">Još <span class="accent">događaja</span></h2>
         <div class="events-grid">${ostali.map(eventKartica).join('')}</div>
       </div>
     </section>` : ''}
@@ -93,11 +93,11 @@ async function loadJSON(name) {
 
 function renderNav(activePage) {
   const pages = [
-    { href: 'index.html', label: 'Home' },
+    { href: 'index.html', label: 'Početna' },
     { href: 'o-nama.html', label: 'O nama' },
     { href: 'usluge.html', label: 'Usluge' },
     { href: 'klijenti.html', label: 'Klijenti' },
-    { href: 'eventi.html', label: 'Eventi' },
+    { href: 'dogadaji.html', label: 'Događaji' },
   ];
   document.getElementById('nav-placeholder').innerHTML = `
     <nav id="main-nav">
@@ -129,11 +129,11 @@ function renderFooter(opce, usluge) {
         <div class="footer-col">
           <h4>Linkovi</h4>
           <ul>
-            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">Početna</a></li>
             <li><a href="o-nama.html">O nama</a></li>
             <li><a href="usluge.html">Usluge</a></li>
             <li><a href="klijenti.html">Klijenti</a></li>
-            <li><a href="eventi.html">Eventi</a></li>
+            <li><a href="dogadaji.html">Događaji</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
           </ul>
         </div>
@@ -153,7 +153,7 @@ function renderFooter(opce, usluge) {
         </div>
       </div>
       <div class="footer-bottom">
-        <p>©${new Date().getFullYear()} Avanza. All Rights Reserved.</p>
+        <p>©${new Date().getFullYear()} Avanza. Sva prava pridržana.</p>
         <div class="social-links">
           ${social.map(([n, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${n}</a>`).join('')}
         </div>
@@ -258,12 +258,12 @@ async function initPage(activePage, contentName, extra) {
   renderNav(activePage);
   try {
     const [opce, usluge, klijenti, eventi, stranica] = await Promise.all([
-      loadJSON('opce'), loadJSON('usluge'), loadJSON('klijenti'), loadJSON('eventi'), loadJSON(contentName),
+      loadJSON('opce'), loadJSON('usluge'), loadJSON('klijenti'), loadJSON('dogadaji'), loadJSON(contentName),
     ]);
     const d = { opce, usluge, klijenti, eventi, stranica };
     if (extra) extra(d);
 
-    // Sekcija "Najnoviji eventi" na početnoj – samo ako postoje članci i ako je uključena
+    // Sekcija "Najnoviji događaji" na početnoj – samo ako postoje članci i ako je uključena
     document.querySelectorAll('[data-section="eventi-pocetna"]').forEach(el => {
       el.hidden = !(eventi.pocetna_prikazi && sortiraniClanci(eventi).length);
     });
