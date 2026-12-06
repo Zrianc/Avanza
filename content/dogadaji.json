@@ -1,4 +1,11 @@
 {
+  "clanci": [
+    {
+      "naslov": "Test",
+      "datum": "2026-12-06",
+      "skriveno": false
+    }
+  ],
   "hero_oznaka": "Događaji",
   "hero_naslov": "Događaji koje smo",
   "hero_istaknuto": "popratili",
@@ -8,7 +15,6 @@
   "pocetna_oznaka": "Iz Avanzine kuhinje",
   "pocetna_naslov": "Najnoviji",
   "pocetna_istaknuto": "događaji",
-  "clanci": [],
   "cta_oznaka": "Planirate događaj?",
   "cta_naslov": "Popratimo ga",
   "cta_istaknuto": "zajedno",
